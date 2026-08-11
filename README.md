@@ -38,3 +38,9 @@ Instead of repeatedly analyzing the same video for every question, the system pe
                  │
                  ▼
           Audit Answer JSON
+
+
+Input:
+
+video: https://storage.googleapis.com/audit-agent-501715-storage/input/video/LivingRoom1.mp4
+guidelines: https://storage.googleapis.com/audit-agent-501715-storage/input/guidelines/guidelines.pdf
