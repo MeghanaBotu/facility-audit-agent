@@ -1,0 +1,5 @@
+Agent 1A analyzes one facility walkthrough video from Google Cloud Storage and creates a structured Evidence Index JSON.
+
+The agent watches the complete video once using Gemini on Vertex AI. It identifies meaningful facility segments, visible observations, audio commentary, audio-visual alignment, audit-relevant tags, key-frame timestamps, frame descriptions, selection reasons, and uncertainties.
+
+This phase does not extract JPG images, upload frames, use a vector database, interpret audit guidelines, answer audit questions, or determine compliance.
